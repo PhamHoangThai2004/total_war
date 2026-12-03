@@ -18,4 +18,5 @@
 16:20 03/12/2026 (Cty): Sửa file battlefield_buildings.loc
 16:24 03/12/2026 (Cty): Sửa file battlefield_deployable_siege_items.loc
 16:32 03/12/2026 (Cty): Sửa file battles.loc
-16:32 03/12/2026 (Cty): Sửa file building_culture_variants.loc
+16:36 03/12/2026 (Cty): Sửa file building_culture_variants.loc
+17:01 03/12/2026 (Cty): Sửa file campaign_map_slots.loc
