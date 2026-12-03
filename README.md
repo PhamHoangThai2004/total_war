@@ -2,3 +2,5 @@
 16:11 02/12/2026 (Cty): Sửa file agent_culture_details.loc
 16:33 02/12/2026 (Cty): Sửa file aide_de_camp_speeches.loc
 17:14 02/12/2026 (Cty): Sửa file ancillaries.loc
+
+09:21 03/12/2026 (Cty): Sửa file battle_script_strings.loc
