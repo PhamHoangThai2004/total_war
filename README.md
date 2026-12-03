@@ -22,3 +22,4 @@
 17:01 03/12/2026 (Cty): Sửa file campaign_map_slots.loc
 17:03 03/12/2026 (Cty): Sửa file campaign_ground_types.loc
 17:07 03/12/2026 (Cty): Sửa file commodity_unit_names.loc
+17:011 03/12/2026 (Cty): Sửa file empires.loc
