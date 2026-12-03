@@ -15,3 +15,4 @@
 11:40 03/12/2026 (Cty): Sửa file unit_class.loc
 11:54 03/12/2026 (Cty): Sửa file character_skills.loc
 11:54 03/12/2026 (Cty): Sửa file battlefield_building_categories.loc
+11:54 03/12/2026 (Cty): Sửa file battlefield_buildings.loc
