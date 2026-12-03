@@ -9,3 +9,4 @@
 10:14 03/12/2026 (Cty): Sửa file unit_description_texts.loc
 10:20 03/12/2026 (Cty): Sửa file unit_castes.loc
 10:28 03/12/2026 (Cty): Sửa file unit_abilities.loc
+11:26 03/12/2026 (Cty): Sửa file unit_category.loc
