@@ -4,3 +4,5 @@
 17:14 02/12/2026 (Cty): Sửa file ancillaries.loc
 
 09:21 03/12/2026 (Cty): Sửa file battle_script_strings.loc
+09:47 03/12/2026 (Cty): Sửa file battle_script_advice_strings.loc
+
