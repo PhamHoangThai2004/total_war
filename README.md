@@ -10,3 +10,4 @@
 10:20 03/12/2026 (Cty): Sửa file unit_castes.loc
 10:28 03/12/2026 (Cty): Sửa file unit_abilities.loc
 11:26 03/12/2026 (Cty): Sửa file unit_category.loc
+11:30 03/12/2026 (Cty): Sửa file wind_levels.loc
