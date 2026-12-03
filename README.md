@@ -12,3 +12,4 @@
 11:26 03/12/2026 (Cty): Sửa file unit_category.loc
 11:30 03/12/2026 (Cty): Sửa file wind_levels.loc
 11:35 03/12/2026 (Cty): Sửa file unit_info_card_abilities_strings.loc
+11:40 03/12/2026 (Cty): Sửa file unit_class.loc
