@@ -17,3 +17,4 @@
 16:14 03/12/2026 (Cty): Sửa file battlefield_building_categories.loc
 16:20 03/12/2026 (Cty): Sửa file battlefield_buildings.loc
 16:24 03/12/2026 (Cty): Sửa file battlefield_deployable_siege_items.loc
+16:32 03/12/2026 (Cty): Sửa file battles.loc
