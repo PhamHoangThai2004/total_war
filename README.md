@@ -29,3 +29,4 @@
 16:43 04/12/2026 (Cty): Sửa file character_trait_levels.loc
 16:46 04/12/2026 (Cty): Sửa file dilemmas.loc
 16:55 04/12/2026 (Cty): Sửa file diplomacy_strings.loc
+17:14 04/12/2026 (Cty): Sửa file effect_bundles.loc
