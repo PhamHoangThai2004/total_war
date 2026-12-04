@@ -26,3 +26,4 @@
 17:16 03/12/2026 (Cty): Sửa file building_description_texts.loc
 
 16:36 04/12/2026 (Cty): Sửa file character_skill_node_sets.loc
+16:43 04/12/2026 (Cty): Sửa file character_trait_levels.loc
