@@ -24,3 +24,5 @@
 17:07 03/12/2026 (Cty): Sửa file commodity_unit_names.loc
 17:11 03/12/2026 (Cty): Sửa file empires.loc
 17:16 03/12/2026 (Cty): Sửa file building_description_texts.loc
+
+16:36 04/12/2026 (Cty): Sửa file character_skill_node_sets.loc
