@@ -27,3 +27,4 @@
 
 16:36 04/12/2026 (Cty): Sửa file character_skill_node_sets.loc
 16:43 04/12/2026 (Cty): Sửa file character_trait_levels.loc
+16:46 04/12/2026 (Cty): Sửa file dilemmas.loc
