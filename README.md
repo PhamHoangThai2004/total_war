@@ -30,3 +30,5 @@
 16:46 04/12/2026 (Cty): Sửa file dilemmas.loc
 16:55 04/12/2026 (Cty): Sửa file diplomacy_strings.loc
 17:14 04/12/2026 (Cty): Sửa file effect_bundles.loc
+
+16:48 07/12/2026 (Cty): Sửa file effects.loc
