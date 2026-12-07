@@ -32,3 +32,4 @@
 17:14 04/12/2026 (Cty): Sửa file effect_bundles.loc
 
 16:48 07/12/2026 (Cty): Sửa file effects.loc
+17:10 07/12/2026 (Cty): Sửa file encyclopedia_blocks.loc
