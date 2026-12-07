@@ -35,3 +35,4 @@
 17:10 07/12/2026 (Cty): Sửa file encyclopedia_blocks.loc
 17:18 07/12/2026 (Cty): Sửa file encyclopedia_pages.loc
 17:20 07/12/2026 (Cty): Sửa file encyclopedia_template_strings.loc
+17:20 07/12/2026 (Cty): Sửa file encyclopedia_tutorial_video_game_areas.loc
