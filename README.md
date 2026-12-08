@@ -54,3 +54,4 @@
 15:36 08/12/2026 (Cty): Sửa file ministerial_positions_strings.loc
 15:48 08/12/2026 (Cty): Sửa file missions.loc
 15:53 08/12/2026 (Cty): Sửa file movie_event_strings.loc
+15:57 08/12/2026 (Cty): Sửa file multiplayer_faction_descriptions.loc
