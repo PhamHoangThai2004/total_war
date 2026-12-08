@@ -45,3 +45,4 @@
 11:06 08/12/2026 (Cty): Sửa file famous_battle_pools.loc
 11:14 08/12/2026 (Cty): Sửa file government_types.loc
 11:18 08/12/2026 (Cty): Sửa file governorships.loc
+11:23 08/12/2026 (Cty): Sửa file honour_factors.loc
