@@ -41,3 +41,4 @@
 10:43 08/12/2026 (Cty): Sửa file encyclopedia_tutorial_video_subtitle_texts.loc
 10:45 08/12/2026 (Cty): Sửa file encyclopedia_tutorial_videos.loc
 10:52 08/12/2026 (Cty): Sửa file event_log_descriptions.loc
+11:02 08/12/2026 (Cty): Sửa file factions.loc
