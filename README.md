@@ -60,3 +60,4 @@
 16:31 08/12/2026 (Cty): Sửa file pre_battle_speeches.loc
 16:35 08/12/2026 (Cty): Sửa file public_order_factors.loc
 16:42 08/12/2026 (Cty): Sửa file quotes.loc
+16:47 08/12/2026 (Cty): Sửa file quotes_people.loc
