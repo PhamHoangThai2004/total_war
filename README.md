@@ -43,3 +43,4 @@
 10:52 08/12/2026 (Cty): Sửa file event_log_descriptions.loc
 11:02 08/12/2026 (Cty): Sửa file factions.loc
 11:06 08/12/2026 (Cty): Sửa file famous_battle_pools.loc
+11:14 08/12/2026 (Cty): Sửa file government_types.loc
