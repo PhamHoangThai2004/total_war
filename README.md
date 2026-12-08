@@ -58,3 +58,4 @@
 16:01 08/12/2026 (Cty): Sửa file pdlc.loc
 16:06 08/12/2026 (Cty): Sửa file population_classes.loc
 16:31 08/12/2026 (Cty): Sửa file pre_battle_speeches.loc
+16:35 08/12/2026 (Cty): Sửa file public_order_factors.loc
