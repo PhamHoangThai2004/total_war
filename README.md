@@ -49,3 +49,4 @@
 11:42 08/12/2026 (Cty): Sửa file incidents.loc
 11:53 08/12/2026 (Cty): Sửa file loyalty_factors.loc
 15:14 08/12/2026 (Cty): Sửa file message_event_strings.loc
+15:22 08/12/2026 (Cty): Sửa file message_event_text.loc
