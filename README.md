@@ -62,3 +62,4 @@
 16:42 08/12/2026 (Cty): Sửa file quotes.loc
 16:47 08/12/2026 (Cty): Sửa file quotes_people.loc
 16:53 08/12/2026 (Cty): Sửa file random_localisation_strings.loc
+16:57 08/12/2026 (Cty): Sửa file region_economics_factors.loc
