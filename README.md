@@ -37,3 +37,5 @@
 17:20 07/12/2026 (Cty): Sửa file encyclopedia_template_strings.loc
 17:22 07/12/2026 (Cty): Sửa file encyclopedia_tutorial_video_game_areas.loc
 17:24 07/12/2026 (Cty): Sửa file encyclopedia_tutorial_video_section_titles.loc
+
+10:43 08/12/2026 (Cty): Sửa file encyclopedia_tutorial_video_subtitle_texts.loc
