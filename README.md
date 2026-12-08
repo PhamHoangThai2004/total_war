@@ -47,3 +47,4 @@
 11:18 08/12/2026 (Cty): Sửa file governorships.loc
 11:23 08/12/2026 (Cty): Sửa file honour_factors.loc
 11:42 08/12/2026 (Cty): Sửa file incidents.loc
+11:53 08/12/2026 (Cty): Sửa file loyalty_factors.loc
