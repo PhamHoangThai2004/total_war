@@ -56,3 +56,4 @@
 15:53 08/12/2026 (Cty): Sửa file movie_event_strings.loc
 15:57 08/12/2026 (Cty): Sửa file multiplayer_faction_descriptions.loc
 16:01 08/12/2026 (Cty): Sửa file pdlc.loc
+16:06 08/12/2026 (Cty): Sửa file population_classes.loc
