@@ -42,3 +42,4 @@
 10:45 08/12/2026 (Cty): Sửa file encyclopedia_tutorial_videos.loc
 10:52 08/12/2026 (Cty): Sửa file event_log_descriptions.loc
 11:02 08/12/2026 (Cty): Sửa file factions.loc
+11:06 08/12/2026 (Cty): Sửa file famous_battle_pools.loc
