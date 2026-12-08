@@ -52,3 +52,4 @@
 15:22 08/12/2026 (Cty): Sửa file message_event_text.loc
 15:28 08/12/2026 (Cty): Sửa file ministerial_position_default_names.loc
 15:36 08/12/2026 (Cty): Sửa file ministerial_positions_strings.loc
+15:48 08/12/2026 (Cty): Sửa file missions.loc
