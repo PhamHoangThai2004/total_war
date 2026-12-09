@@ -69,3 +69,4 @@
 11:46 09/12/2026 (Cty): Sửa file religions.loc
 11:50 09/12/2026 (Cty): Sửa file shortcut_localisation.loc
 11:53 09/12/2026 (Cty): Sửa file subtitles.loc
+15:29 09/12/2026 (Cty): Sửa file technologies.loc
