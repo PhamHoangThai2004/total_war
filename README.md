@@ -66,3 +66,4 @@
 
 11:39 09/12/2026 (Cty): Sửa file region_unit_resources.loc
 11:42 09/12/2026 (Cty): Sửa file regions_sea.loc
+11:46 09/12/2026 (Cty): Sửa file religions.loc
