@@ -70,3 +70,4 @@
 11:50 09/12/2026 (Cty): Sửa file shortcut_localisation.loc
 11:53 09/12/2026 (Cty): Sửa file subtitles.loc
 15:29 09/12/2026 (Cty): Sửa file technologies.loc
+15:32 09/12/2026 (Cty): Sửa file town_wealth_growth_factors.loc
