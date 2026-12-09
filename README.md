@@ -73,3 +73,4 @@
 15:32 09/12/2026 (Cty): Sửa file town_wealth_growth_factors.loc
 15:38 09/12/2026 (Cty): Sửa file trade_details.loc
 15:43 09/12/2026 (Cty): Sửa file trade_node_groups.loc
+16:35 09/12/2026 (Cty): Sửa file ui_component_localisation.loc
