@@ -75,3 +75,4 @@
 15:43 09/12/2026 (Cty): Sửa file trade_node_groups.loc
 16:35 09/12/2026 (Cty): Sửa file ui_component_localisation.loc
 16:48 09/12/2026 (Cty): Sửa file startpos_jap_boshin.loc
+16:52 09/12/2026 (Cty): Sửa file startpos_jap_gempei.loc
