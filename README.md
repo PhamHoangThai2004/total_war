@@ -80,3 +80,4 @@
 17:02 09/12/2026 (Cty): Sửa file startpos_tut_shogun.loc
 
 10:20 10/12/2026 (Cty): Sửa file ui.loc
+10:23 10/12/2026 (Cty): Xóa file xml
